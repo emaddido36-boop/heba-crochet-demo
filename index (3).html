@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Made by Heba | كروشيه وتريكو يدوي — اللاذقية</title>
+<meta name="description" content="Made by Heba — كروشيه وتريكو يدوي: طواقي، شنط وأغراض صغيرة، قطع منزلية وكارديجان. كل قطعة تتعمل على طلبك. الطلبات على واتساب.">
+<meta property="og:title" content="Made by Heba | كروشيه وتريكو يدوي">
+<meta property="og:description" content="شغل إيدين على ذوقك — طواقي، شنط، قطع منزلية وكارديجان. الطلبات على واتساب.">
+<meta property="og:image" content="hero.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF6EE;
+    --paper:#F4EADC;
+    --ink:#2F2620;
+    --muted:#7C6B5C;
+    --terra:#B4613F;
+    --terra-soft:#F3E1D6;
+    --sage:#77855F;
+    --line:#E8DAC8;
+    --wa:#1E8E5A;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Tajawal","Segoe UI",Tahoma,system-ui,sans-serif;
+    font-weight:400;line-height:1.85;font-size:16px;
+    padding-bottom:92px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:620px;margin:0 auto;padding:0 18px}
+  h1,h2,h3{font-family:"El Messiri","Tajawal",serif;font-weight:600;line-height:1.4;margin:0}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;min-height:600px;display:flex;align-items:flex-end;overflow:hidden;border-radius:0 0 30px 30px}
+  .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+  .hero .veil{position:absolute;inset:0;background:linear-gradient(to top,rgba(38,29,23,.94) 0%,rgba(38,29,23,.72) 38%,rgba(38,29,23,.18) 72%,rgba(38,29,23,.05) 100%)}
+  .hero .inner{position:relative;width:100%;padding:28px 20px 30px;color:#FDF9F3}
+  .brandline{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  .brandline .dot{width:34px;height:1px;background:#E3C9A9}
+  .eyebrow{font-size:12.5px;letter-spacing:.14em;color:#EFDCC4;margin:0 0 6px;text-shadow:0 1px 8px rgba(30,22,17,.55)}
+  .hero h1{font-size:44px;line-height:1.1;letter-spacing:.01em;margin:0}
+  .hero h1 span{display:block;font-family:"Tajawal",sans-serif;font-size:20px;font-weight:500;letter-spacing:0;color:#F3E3CE;margin-top:10px}
+  .hero p.lead{margin:14px 0 20px;font-size:15.5px;color:#F1E6D8;max-width:34ch}
+  .cta-row{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .15s ease,box-shadow .15s ease}
+  .btn:active{transform:scale(.98)}
+  .btn-wa{background:var(--wa);color:#fff;box-shadow:0 8px 20px rgba(30,142,90,.28)}
+  .btn-ghost{background:rgba(255,255,255,.14);color:#FDF9F3;border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(4px)}
+  .hero .hint{margin:16px 0 0;font-size:12.5px;color:#DCC9B2}
+
+  /* ---------- sections ---------- */
+  section{padding:44px 0 0}
+  .sec-head{margin-bottom:18px}
+  .sec-head .kicker{font-size:12px;letter-spacing:.16em;color:var(--terra);font-weight:700;margin:0 0 4px}
+  .sec-head h2{font-size:27px}
+  .sec-head p{margin:8px 0 0;color:var(--muted);font-size:14.5px}
+
+  /* ---------- categories ---------- */
+  .cats{display:grid;grid-template-columns:1fr;gap:10px}
+  .cat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 14px;display:flex;gap:14px;align-items:center}
+  .cat img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none}
+  .cat .t{font-weight:700;font-size:15.5px;line-height:1.35}
+  .cat .s{font-size:12px;color:var(--muted);margin-top:2px}
+  .cat .go{margin-inline-start:auto;color:#C9B49C;font-size:18px;line-height:1}
+
+  /* ---------- gallery ---------- */
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  figure{margin:0}
+  figure img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:18px;background:var(--paper)}
+  figcaption{font-size:12.5px;color:var(--muted);padding:7px 4px 0;line-height:1.5}
+  figcaption b{color:var(--ink);font-weight:500}
+  .price-tag{display:inline-block;margin-top:6px;font-size:11px;font-weight:700;color:var(--terra);background:var(--terra-soft);border-radius:999px;padding:3px 10px}
+
+  /* ---------- about ---------- */
+  .about{background:var(--paper);border-radius:26px;padding:26px 22px;margin-top:12px}
+  .about h2{font-size:25px;margin-bottom:10px}
+  .about p{margin:0 0 12px;font-size:15px;color:#4A3C31}
+  .about .quote{font-family:"El Messiri",serif;font-size:17px;color:var(--terra);margin:0}
+
+  /* ---------- steps ---------- */
+  .steps{list-style:none;margin:0;padding:0;counter-reset:s}
+  .steps li{position:relative;padding:0 46px 18px 0;counter-increment:s}
+  .steps li::before{
+    content:counter(s);position:absolute;right:0;top:2px;width:32px;height:32px;border-radius:50%;
+    background:var(--terra);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px
+  }
+  .steps li:not(:last-child)::after{content:"";position:absolute;right:15px;top:36px;bottom:4px;width:1px;background:var(--line)}
+  .steps b{display:block;font-size:15.5px}
+  .steps span{font-size:13.5px;color:var(--muted)}
+
+  /* ---------- contact ---------- */
+  .contact{margin-top:44px;background:linear-gradient(160deg,#3A2C23,#57402F);border-radius:26px;padding:28px 22px;color:#F7EDE0;text-align:center}
+  .contact h2{font-size:25px;color:#fff;margin-bottom:8px}
+  .contact p{margin:0 0 18px;font-size:14.5px;color:#E3D3C1}
+  .contact .num{display:block;margin-top:14px;font-size:13px;color:#CDBAA6;letter-spacing:.03em;direction:ltr}
+
+  /* ---------- footer ---------- */
+  footer{padding:34px 18px 30px;text-align:center}
+  footer .ig{font-size:13.5px;color:var(--muted)}
+  footer .ig a{color:var(--terra);font-weight:700}
+  footer .demo{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:#9A8977;line-height:1.7}
+
+  /* ---------- sticky bar ---------- */
+  .bar{position:fixed;inset-inline:0;bottom:0;z-index:30;background:rgba(251,246,238,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+  .bar .inner{max-width:620px;margin:0 auto;display:flex;gap:10px;align-items:center}
+  .bar .btn{flex:1;padding:13px 18px}
+  .bar .ig-btn{flex:none;width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center}
+  .bar .ig-btn svg{width:20px;height:20px;fill:var(--terra)}
+  @media (min-width:760px){
+    body{padding-bottom:0}
+    .bar{display:none}
+    .hero{min-height:660px;border-radius:0 0 40px 40px}
+    .hero .inner{padding:40px 34px 42px}
+    .hero h1{font-size:58px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="bg" src="hero.jpg" alt="طاقية كروشيه بألوان مخططة على رأس زبونة">
+  <div class="veil"></div>
+  <div class="inner">
+    <div class="brandline"><span class="dot"></span><p class="eyebrow">كروشيه وتريكو يدوي · اللاذقية</p></div>
+    <h1>Made by Heba<span>شغل إيدين… على ذوقك</span></h1>
+    <p class="lead">كل قطعة بتتعمل على طلبك، بالمقاس واللون اللي بتحبيه — من الخيط لأيدك.</p>
+    <div class="cta-row">
+      <a class="btn btn-wa" href="https://wa.me/963949666771" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4c1.44.78 3.06 1.2 4.68 1.2 5.44 0 9.84-4.4 9.84-9.84S17.48 2 12.04 2Zm0 17.9c-1.5 0-2.96-.4-4.24-1.16l-.3-.18-3.18.84.84-3.1-.2-.32a8.06 8.06 0 0 1-1.24-4.3c0-4.44 3.62-8.06 8.08-8.06 4.44 0 8.06 3.62 8.06 8.06 0 4.46-3.62 8.08-8.06 8.08Zm4.42-6.04c-.24-.12-1.44-.7-1.66-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.42-1.34-1.66-.14-.24-.02-.38.1-.5.12-.12.26-.3.38-.44.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.32-.74-1.8-.2-.46-.4-.4-.54-.4h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2 0 1.18.86 2.32.98 2.48.12.16 1.7 2.6 4.12 3.64.58.25 1.02.4 1.38.5.58.19 1.1.16 1.52.1.46-.07 1.42-.58 1.62-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28Z"/></svg>
+        اطلبي على واتساب
+      </a>
+      <a class="btn btn-ghost" href="#work">شوفي الشغل</a>
+    </div>
+    <p class="hint">الأسعار على الرسائل — حسب المقاس والخيط.</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="cats">
+    <div class="sec-head">
+      <p class="kicker">أقسام</p>
+      <h2>بتلاقي عندي</h2>
+      <p>كل حاجة بتتعمل بالطلب، ومفيش قطعتين متطابقين.</p>
+    </div>
+    <div class="cats">
+      <div class="cat">
+        <img src="thumb-hats.jpg" alt="طاقية كروشيه">
+        <div><div class="t">طواقي وقبعات</div><div class="s">السعر على الرسائل</div></div>
+        <span class="go" aria-hidden="true">‹</span>
+      </div>
+      <div class="cat">
+        <img src="thumb-bags.jpg" alt="شنطة مفاتيح كروشيه بشكل بومة">
+        <div><div class="t">شنط وأغراض صغيرة</div><div class="s">السعر على الرسائل</div></div>
+        <span class="go" aria-hidden="true">‹</span>
+      </div>
+      <div class="cat">
+        <img src="thumb-home.jpg" alt="قطع كروشيه منزلية">
+        <div><div class="t">قطع منزلية</div><div class="s">السعر على الرسائل</div></div>
+        <span class="go" aria-hidden="true">‹</span>
+      </div>
+      <div class="cat">
+        <img src="thumb-clothes.jpg" alt="كارديجان كروشيه">
+        <div><div class="t">كارديجان وشالات</div><div class="s">السعر على الرسائل</div></div>
+        <span class="go" aria-hidden="true">‹</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="sec-head">
+      <p class="kicker">من الشغل</p>
+      <h2>قطع اتعملت على الطلب</h2>
+      <p>كل صورة من شغل حقيقي — الألوان والمقاسات بتتفق عليها بالرسايل.</p>
+    </div>
+    <div class="grid">
+      <figure>
+        <img src="g1.jpg" alt="شنطة مفاتيح كروشيه بشكل بومة أزرق على ورق جرائد">
+        <figcaption><b>بومة كروشيه</b><br>شنطة مفاتيح — على طلب زبونة<span class="price-tag">السعر على الرسائل</span></figcaption>
+      </figure>
+      <figure>
+        <img src="g2.jpg" alt="مربعات كروشيه بألوان رمادي ووردي وأخضر">
+        <figcaption><b>مربعات كروشيه</b><br>قطع منزلية<span class="price-tag">السعر على الرسائل</span></figcaption>
+      </figure>
+      <figure>
+        <img src="g3.jpg" alt="كارديجان كروشيه بمربعات زرقاء وبيضاء على علاقة">
+        <figcaption><b>كارديجان مربعات</b><br>شغل تريكو ثقيل<span class="price-tag">السعر على الرسائل</span></figcaption>
+      </figure>
+      <figure>
+        <img src="g4.jpg" alt="وردة كروشيه زرقاء داخل علبة هدية">
+        <figcaption><b>وردة كروشيه</b><br>بالعلبة — هدية جاهزة<span class="price-tag">السعر على الرسائل</span></figcaption>
+      </figure>
+      <figure>
+        <img src="g5.jpg" alt="كرات خيوط كروشيه بألوان أخضر وأبيض وأصفر مع إبرة كروشيه">
+        <figcaption><b>من الخيط للقطعة</b><br>الألوان على ذوقك<span class="price-tag">السعر على الرسائل</span></figcaption>
+      </figure>
+      <figure>
+        <img src="g6.jpg" alt="طاقية كروشيه شتوية بألوان بنفسجي وأخضر">
+        <figcaption><b>طاقية شتوية</b><br>قطعة واحدة، على المقاس<span class="price-tag">السعر على الرسائل</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="about">
+      <p class="kicker" style="font-size:12px;letter-spacing:.16em;color:var(--terra);font-weight:700;margin:0 0 6px">عن الشغل</p>
+      <h2>شغل يدوي، قطعة قطعة</h2>
+      <p>أنا هبة، وبشتغل كروشيه وتريكو بإيدي — طواقي، شنط وأغراض صغيرة، قطع منزلية، وكارديجان. كل قطعة بتتبدأ بخيط وبتخلص على المقاس واللون اللي انت بتحبيه.</p>
+      <p>الطلبات بتتاخد بالرسايل، وبنفق على التفاصيل سوا: المقاس، اللون، والخيط — قبل ما أبدأ الشغل.</p>
+      <p class="quote">«specially for you» — لأنها بتتعمل مخصوص إلك.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <p class="kicker">إزاي تطلبي</p>
+      <h2>تلات خطوات</h2>
+    </div>
+    <ol class="steps">
+      <li><b>ابعتلي رسالة على واتساب</b><span>قولي عايزة إيه، ومعاك صورة لو عندك حاجة في بالك.</span></li>
+      <li><b>نتفق على المقاس واللون</b><span>بنختار الخيط والمقاس، وأنا بقولك السعر والمدة.</span></li>
+      <li><b>أبدأ الشغل وأسلّمك</b><span>بتوصلك القطعة جاهزة، ونتفق على طريقة الاستلام في الرسايل.</span></li>
+    </ol>
+  </section>
+
+  <section>
+    <div class="contact">
+      <h2>عندك فكرة؟ خلينا نعملها</h2>
+      <p>ابعتيلي صورة أو وصف، وأنا بقولك تنفع ولا لأ وكام تاخد وقت.</p>
+      <a class="btn btn-wa" href="https://wa.me/963949666771" target="_blank" rel="noopener">اطلبي على واتساب</a>
+      <span class="num">+963 949 666 771</span>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p class="ig">الحساب على إنستجرام: <a href="https://www.instagram.com/made.byheba/" target="_blank" rel="noopener">@made.byheba</a></p>
+  <p class="demo">نموذج مقترح — غير رسمي.<br>الصور من حساب made.byheba على إنستجرام. الصفحة دي عرض تصميم مش الصفحة الرسمية للنشاط.</p>
+</footer>
+
+<div class="bar">
+  <div class="inner">
+    <a class="btn btn-wa" href="https://wa.me/963949666771" target="_blank" rel="noopener">اطلبي على واتساب</a>
+    <a class="ig-btn" href="https://www.instagram.com/made.byheba/" target="_blank" rel="noopener" aria-label="إنستجرام made.byheba">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.58.01 4.85.07 1.17.05 1.96.24 2.65.51.72.28 1.28.65 1.84 1.21.56.56.93 1.12 1.21 1.84.27.69.46 1.48.51 2.65.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.24 1.96-.51 2.65a5.1 5.1 0 0 1-1.21 1.84c-.56.56-1.12.93-1.84 1.21-.69.27-1.48.46-2.65.51-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.96-.24-2.65-.51a5.1 5.1 0 0 1-1.84-1.21 5.1 5.1 0 0 1-1.21-1.84c-.27-.69-.46-1.48-.51-2.65C2.21 15.58 2.2 15.2 2.2 12s.01-3.58.07-4.85c.05-1.17.24-1.96.51-2.65.28-.72.65-1.28 1.21-1.84.56-.56 1.12-.93 1.84-1.21.69-.27 1.48-.46 2.65-.51C8.42 2.21 8.8 2.2 12 2.2Zm0 1.8c-3.14 0-3.49.01-4.72.07-.95.04-1.47.2-1.81.34-.46.18-.78.39-1.12.73-.34.34-.55.66-.73 1.12-.14.34-.3.86-.34 1.81C3.21 8.51 3.2 8.86 3.2 12s.01 3.49.07 4.72c.04.95.2 1.47.34 1.81.18.46.39.78.73 1.12.34.34.66.55 1.12.73.34.14.86.3 1.81.34 1.23.06 1.58.07 4.72.07s3.49-.01 4.72-.07c.95-.04 1.47-.2 1.81-.34.46-.18.78-.39 1.12-.73.34-.34.55-.66.73-1.12.14-.34.3-.86.34-1.81.06-1.23.07-1.58.07-4.72s-.01-3.49-.07-4.72c-.04-.95-.2-1.47-.34-1.81a3.3 3.3 0 0 0-.73-1.12 3.3 3.3 0 0 0-1.12-.73c-.34-.14-.86-.3-1.81-.34C15.49 4.01 15.14 4 12 4Zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8Zm0 1.8a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2Zm5.2-2.1a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Z"/></svg>
+    </a>
+  </div>
+</div>
+
+</body>
+</html>
